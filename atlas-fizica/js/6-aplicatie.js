@@ -16,7 +16,7 @@ var CH=[
 ['Agitația termică. Structura discretă','Noțiuni de bază. Gazul ideal','Transformările simple ale gazului ideal','Energia internă, lucrul, căldura. Principiul I','Calorimetrie','Principiul II. Ciclul Carnot. Mașini termice','Transformări de stare de agregare','Fenomene de suprafață și capilare'].forEach(function(t,i){ CH.push({id:'cap-'+(i+1),d:'heat',l:''+(i+1),t:t}); });
 ['Legea lui Coulomb','Câmpul electrostatic. Potențialul. Tensiunea','Condensatorul plan. Capacitatea','Curentul electric. Rezistența','Legea lui Ohm. Reostatul. Potențiometrul','Gruparea rezistoarelor','Sursa de tensiune. Gruparea generatoarelor','Rețele electrice. Teoremele lui Kirchhoff','Energia, puterea, efectul Joule. Protecție','Efectul magnetic. Inducția magnetică','Inducția electromagnetică'].forEach(function(t,i){ CH.push({id:'cap-'+(i+9),d:'volt',l:''+(i+9),t:t}); });
 var ORDER=CH.map(function(c){return c.id}).concat(['formular']);
-var DOM={mec:['Mecanică','Mișcare, forțe, energie, impuls și echilibru. Programa clasei a IX-a, aici ca recapitulare.'],heat:['Termodinamică','Gaze, căldură, motoare și schimbări de stare.'],volt:['Electricitate și magnetism','Câmpuri, circuite de curent continuu și inducție.']};
+var DOM={mec:['Mecanică','Mișcare, forțe, energie, impuls și echilibru.'],heat:['Termodinamică','Gaze, căldură, motoare și schimbări de stare.'],volt:['Electricitate și magnetism','Câmpuri, circuite de curent continuu și inducție.']};
 
 /* ---------- Teste: [întrebare, [variante], index corect, explicație] ---------- */
 var QZ={
