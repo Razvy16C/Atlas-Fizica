@@ -134,7 +134,7 @@ function build(){
     html+='<div data-domain="'+d+'"><h2>'+DOM[d][0]+'</h2>'+list.map(link).join('')+'</div>';
     home+='<section class="dcard" data-domain="'+d+'"><h2>'+DOM[d][0]+'</h2><p>'+DOM[d][1]+'</p><ol>'+list.map(function(c){return '<li>'+link(c)+'</li>'}).join('')+'</ol></section>';
   });
-  html+='<div data-domain="mec"><h2>Mai mult</h2><a href="#formular"><span class="n">∑</span><span>Formularul clasei a X-a</span></a></div>';
+  html+='<div data-domain="mec"><h2>Mai mult</h2><a href="#formular"><span class="n">∑</span><span>Formularul complet</span></a></div>';
   $('#side').innerHTML=html; $('#homeGrid').innerHTML=home;
   $('#formGrid').innerHTML=FM.map(function(g){ return '<article class="fcard" data-domain="'+g[0]+'"><h3>'+g[1]+'</h3>'+g[2].map(function(f){ return '<p class="fm" style="border:0;padding:6px 0;background:none"><span class="mf">'+f[0]+'</span><small>'+f[1]+'</small></p>'; }).join('')+'</article>'; }).join('');
   $('#totalCh').textContent=CH.length;
